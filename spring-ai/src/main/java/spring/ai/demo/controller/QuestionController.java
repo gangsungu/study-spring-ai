@@ -18,6 +18,6 @@ public class QuestionController {
 
     @PostMapping("/ask")
     public Answer askQuestion(@RequestBody Question question) {
-        return null;
+        return openAIService.getAnswer(question);
     }
 }
