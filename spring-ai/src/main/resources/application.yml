@@ -5,4 +5,6 @@ spring:
     openai:
       api-key: ${OPENAI_API_KEY}
       chat:
-        model: gpt-4o-mini
+        model: gpt-4o-mini  # 품질 및 비용 티어 선택
+        temperature: 0.1    # 0.0 ~ 2.0 설정가능, 왜 답이 매번 다른가에 대한 설정, 낮을수록 비슷한 답을 반환함 높을수록 창의적
+        max-tokens: 500     # 응답 길이, 폭주 방지 안전벨트
